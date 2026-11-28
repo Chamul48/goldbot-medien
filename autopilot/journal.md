@@ -1,5 +1,15 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-11-28 (Kurzlauf, Samstag)
+- „Nächstes Mal“ von gestern erledigt:
+  - Fiverr-Profilbild: weiter die Testvorschau (21. Tag).
+  - Wie geplant nur Kurzlauf.
+- Kurs 3.339,55 € (+0,1 %). gold.de zeigt am Samstag nur 2 Angebote (+2,9 %), das Lager-Angebot von gestern fehlt.
+  **Gelernt:** Wochenend-Listen sind dünn. Daraus keine neue Spanne ableiten, die vom Freitag gilt weiter.
+- Empfehlung unverändert 3.400–3.435 €. Shop unverändert (24 Tage). Nichts geändert.
+- **Nächstes Mal (So):** Kurzlauf. **Montag:** voller Vergleich aller Produkte. Den letzten vollen Vergleich
+  gab es am 23.11.
+
 ## 2026-11-27 (Kurzlauf)
 - „Nächstes Mal“ von gestern erledigt:
   - philoro-Preisliste hat heute neue Werte (3.448,22 €). Die Produktseite `…/gold-philharmonic-1-oz-1506v` nennt
