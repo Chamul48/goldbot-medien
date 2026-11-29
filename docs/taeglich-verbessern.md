@@ -26,7 +26,9 @@ Der Inhaber ist kein Programmierer: alles für ihn auf Deutsch, Ergebnis zuerst,
   **Höchstens 3 URLs pro Aufruf**, Ausgabe mit `-o %TEMP%\x.json` in eine Datei. Desktop Commander wartet bei
   Fernaufrufen **höchstens 3 s**; danach läuft der Prozess im Hintergrund weiter. Also starten, kurz anderes tun
   und dann die Datei mit `read_file` lesen. Fehlt sie noch, später erneut versuchen. Den Prozess nicht neu starten,
-  sonst ist die Datei gesperrt. Vorher mit `list_devices` prüfen, ob der PC online ist.
+  sonst ist die Datei gesperrt. Vorher mit `list_devices` prüfen, ob der PC online ist **und auch wirklich
+  `DESKTOP-0GHOAH2` heißt**. Am 29.11. stand unter derselben ID plötzlich „Mac.telekom.ip“. Heißt das Gerät anders,
+  dort nichts ausführen und nichts schreiben, im Bericht melden und ohne PC weitermachen.
   **URLs immer ausschreiben.** Keine cmd-Variablen wie `set G=… && (… %G% …)` in derselben Zeile verwenden, denn cmd
   setzt `%G%` beim Einlesen der Zeile ein, also bevor `set` gelaufen ist. Die URL ist dann leer, und das Skript
   meldet trotzdem „3 Seiten gelesen“ (Fehler 23.11.). Mehrere Aufrufe nacheinander: `(aufruf1 & aufruf2) > log 2>&1`.

@@ -1,5 +1,17 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-11-29 (Kurzlauf, Sonntag, ohne PC)
+- **PC nicht verfügbar / Geräte-ID geändert:** `list_devices` zeigt DESKTOP-0GHOAH2 nicht mehr. Die bisherige ID
+  `af79fa25-…` heißt jetzt „Mac.telekom.ip“ (online, App 0.3.1).
+  - Ein `start_process` dorthin schlug fehl („Failed to get process ID“).
+  - Vorher hatte ich bereits das harmlose Filter-Skript `C:\Users\User\AppData\Local\Temp\f29.py` dorthin geschrieben.
+    Ich habe es nicht gelöscht, um auf dem unbekannten Gerät nichts weiter auszuführen.
+  - **Regel ab jetzt:** Vor jedem PC-Aufruf `list_devices` prüfen und nur auf einem Gerät namens DESKTOP-0GHOAH2 arbeiten.
+- Deshalb heute weder Preise noch Fiverr-Profil gelesen. Sonntag, Kurs = Samstag 3.339,55 €. Empfehlung unverändert.
+- Shop unverändert (25 Tage, per Connector geprüft). Nichts geändert.
+- **Nächstes Mal (Montag):** zuerst `list_devices` prüfen. Ist DESKTOP-0GHOAH2 da, den vollen Vergleich nachholen.
+  Wenn nicht, mit WebSearch-Auszügen arbeiten und das kennzeichnen. Den Inhaber nach dem Gerät fragen.
+
 ## 2026-11-28 (Kurzlauf, Samstag)
 - „Nächstes Mal“ von gestern erledigt:
   - Fiverr-Profilbild: weiter die Testvorschau (21. Tag).
