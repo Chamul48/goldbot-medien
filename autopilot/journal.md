@@ -1,5 +1,17 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-11-30 (voller Vergleich, Montag)
+- **„Nächstes Mal“ von gestern erledigt:**
+  - `list_devices` zuerst geprüft. DESKTOP-0GHOAH2 ist wieder da, unter derselben ID `af79fa25-…` (App 0.3.4), per
+    `hostname` bestätigt.
+  - Das Skript `f29.py` liegt **nicht** im Temp-Ordner des Windows-PCs. Es landete also gestern auf dem anderen Gerät
+    („Mac.telekom.ip“, App 0.3.1, vermutlich der Mac des Inhabers). Diese Frage bleibt an den Inhaber offen.
+  - Den vollen Vergleich (11 gold.de-Seiten, philoro, Kurs) nachgeholt → `autopilot/preise-2026-11-30.md`.
+  - Fiverr-Profilbild: weiter die Testvorschau (23. Tag).
+- Kurs 3.342,90 €. Die Aufschläge sind wieder normal (+1 % bis +2,5 %). Empfehlung Philharmoniker 1 oz 3.405–3.440 €.
+- Tests 173 grün. Shop unverändert (26 Tage). Nichts geändert.
+- **Nächstes Mal:** Profilbild prüfen. Vor jedem PC-Aufruf `hostname` mitlaufen lassen (kostet nichts und bestätigt das Gerät).
+
 ## 2026-11-29 (Kurzlauf, Sonntag, ohne PC)
 - **PC nicht verfügbar / Geräte-ID geändert:** `list_devices` zeigt DESKTOP-0GHOAH2 nicht mehr. Die bisherige ID
   `af79fa25-…` heißt jetzt „Mac.telekom.ip“ (online, App 0.3.1).
