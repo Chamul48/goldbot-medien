@@ -1,5 +1,17 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-05 (Kurzlauf, Samstag, ohne PC)
+- **Aufgestaute Läufe:** 1.–4.12. kamen erst heute an, die Sitzung war inaktiv. Ich mache nur diesen einen Lauf.
+- „Nächstes Mal“ (Profilbild prüfen, `hostname` mitlaufen lassen): nicht möglich. Unter der PC-ID `af79fa25-…` meldet
+  sich heute **„Mac-mini-von-Jakob.local“** (App 0.3.1). Am 29.11. hieß es „Mac.telekom.ip“ (App 0.3.1), am 30.11. war
+  es wieder DESKTOP-0GHOAH2 (App 0.3.4).
+  - **Verdacht:** Ein zweites Gerät, vielleicht nicht das des Inhabers, nutzt dieselbe Desktop-Commander-Kennung.
+  - Nichts ausgeführt, nichts geschrieben. **Inhaber muss die Geräte unter mcp.desktopcommander.app prüfen.**
+- Kein Live-Kurs per WebSearch (letzter Auszug: ca. 3.333 € am 27.11.). Die Empfehlung vom 30.11. gilt mit Vorbehalt.
+- Shop per Connector geprüft: unverändert (31 Tage). Nichts geändert.
+- **Nächstes Mal:** `list_devices` prüfen. Nur bei DESKTOP-0GHOAH2 **und** `hostname`-Bestätigung (erster Befehl allein,
+  vor allem anderen) weiterarbeiten.
+
 ## 2026-11-30 (voller Vergleich, Montag)
 - **„Nächstes Mal“ von gestern erledigt:**
   - `list_devices` zuerst geprüft. DESKTOP-0GHOAH2 ist wieder da, unter derselben ID `af79fa25-…` (App 0.3.4), per
