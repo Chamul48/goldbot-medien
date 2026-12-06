@@ -1,5 +1,12 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-06 (Kurzlauf, Sonntag, ohne PC)
+- „Nächstes Mal“ geprüft: `list_devices` zeigt unter `af79fa25-…` weiter „Mac-mini-von-Jakob.local“ (App 0.3.1).
+  DESKTOP-0GHOAH2 fehlt ganz. Neu dabei ist ein Gerät „DESKTOP-II632H2“ (offline, neue ID `404c993c-…`, App 0.3.5).
+  Nichts ausgeführt.
+- Shop per Connector geprüft: unverändert (32 Tage). Nichts geändert.
+- **Nächstes Mal:** gleiche Prüfung. Solange der Inhaber die Geräte nicht klärt, nur Kurzläufe ohne PC.
+
 ## 2026-12-05 (Kurzlauf, Samstag, ohne PC)
 - **Aufgestaute Läufe:** 1.–4.12. kamen erst heute an, die Sitzung war inaktiv. Ich mache nur diesen einen Lauf.
 - „Nächstes Mal“ (Profilbild prüfen, `hostname` mitlaufen lassen): nicht möglich. Unter der PC-ID `af79fa25-…` meldet
