@@ -1,5 +1,13 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-07 (Kurzlauf, Montag, ohne PC)
+- „Nächstes Mal“ geprüft: Unter `af79fa25-…` meldet sich weiter „Mac-mini-von-Jakob.local“. „DESKTOP-II632H2“
+  (`404c993c-…`, App 0.3.5) ist jetzt online. Ist das ein neuer PC des Inhabers? Ohne seine Bestätigung führe ich dort
+  nichts aus (CLAUDE.md nennt DESKTOP-0GHOAH2).
+- Den vollen Montagsvergleich musste ich ausfallen lassen. Shop unverändert (33 Tage).
+- **Nächstes Mal:** Bestätigt der Inhaber DESKTOP-II632H2, dann CLAUDE.md und die Anleitung anpassen
+  (Pfad `C:\Users\User\Desktop\goldbot-medien` und `.venv` dort prüfen) und den vollen Vergleich nachholen.
+
 ## 2026-12-06 (Kurzlauf, Sonntag, ohne PC)
 - „Nächstes Mal“ geprüft: `list_devices` zeigt unter `af79fa25-…` weiter „Mac-mini-von-Jakob.local“ (App 0.3.1).
   DESKTOP-0GHOAH2 fehlt ganz. Neu dabei ist ein Gerät „DESKTOP-II632H2“ (offline, neue ID `404c993c-…`, App 0.3.5).
