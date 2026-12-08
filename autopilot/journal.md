@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-08 (Kurzlauf, ohne PC)
+- „Nächstes Mal“ geprüft: Der Inhaber hat sich zu den Geräten noch nicht geäußert, die Liste ist wie am 07.12.
+  Deshalb nichts auf einem PC ausgeführt.
+- Shop unverändert (34 Tage). Nichts geändert.
+- **Nächstes Mal:** gleiche Prüfung.
+
 ## 2026-12-07 (Kurzlauf, Montag, ohne PC)
 - „Nächstes Mal“ geprüft: Unter `af79fa25-…` meldet sich weiter „Mac-mini-von-Jakob.local“. „DESKTOP-II632H2“
   (`404c993c-…`, App 0.3.5) ist jetzt online. Ist das ein neuer PC des Inhabers? Ohne seine Bestätigung führe ich dort
