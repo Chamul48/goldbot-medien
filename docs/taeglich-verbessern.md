@@ -29,7 +29,9 @@ Der Inhaber ist kein Programmierer: alles für ihn auf Deutsch, Ergebnis zuerst,
   sonst ist die Datei gesperrt. Vorher mit `list_devices` prüfen, ob der PC online ist **und auch wirklich
   `DESKTOP-0GHOAH2` heißt**. Unter derselben ID standen schon andere Geräte: am 29.11. „Mac.telekom.ip“, am 05.12.
   „Mac-mini-von-Jakob.local“. Der erste Befehl ist deshalb immer allein `hostname`, und erst wenn der DESKTOP-0GHOAH2
-  meldet, geht es weiter. Heißt das Gerät anders,
+  meldet, geht es weiter. Achtung: Am 09.12. zeigte die Liste „DESKTOP-0GHOAH2“, `hostname` lieferte
+  aber einen Mac („Mini-von-Jakob“, zsh). Der Name in der Liste beweist also nichts, nur die `hostname`-Antwort zählt.
+  Heißt das Gerät anders,
   dort nichts ausführen und nichts schreiben, im Bericht melden und ohne PC weitermachen.
   **URLs immer ausschreiben.** Keine cmd-Variablen wie `set G=… && (… %G% …)` in derselben Zeile verwenden, denn cmd
   setzt `%G%` beim Einlesen der Zeile ein, also bevor `set` gelaufen ist. Die URL ist dann leer, und das Skript

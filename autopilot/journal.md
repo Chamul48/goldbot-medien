@@ -1,5 +1,16 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-09 (Kurzlauf, ohne PC)
+- **Wichtig:** `list_devices` zeigt `af79fa25-…` als „DESKTOP-0GHOAH2“. `hostname` (cmd schlug fehl, dann ohne
+  Shell-Angabe) lieferte aber „Mini-von-Jakob.telekom.ip“ über `/bin/zsh`.
+  - **Der angezeigte Gerätename ist also nicht verlässlich.** Ein Mac eines Dritten („Jakob“) hängt an dieser ID.
+  - Außer `hostname` lief dort nichts, es wurde nichts geschrieben.
+- **Gelernt / Regel verschärft:** `list_devices` allein reicht nicht. `hostname` muss DESKTOP-0GHOAH2 liefern, und die
+  Shell muss cmd sein (eine Mac-Shell bedeutet Abbruch).
+- Shop unverändert (35 Tage). Nichts geändert.
+- **Nächstes Mal:** Bis der Inhaber die Geräte geklärt hat (Gerät `af79fa25-…` unter mcp.desktopcommander.app
+  widerrufen und den PC neu verbinden), **keinen** PC-Aufruf machen, auch nicht `hostname`.
+
 ## 2026-12-08 (Kurzlauf, ohne PC)
 - „Nächstes Mal“ geprüft: Der Inhaber hat sich zu den Geräten noch nicht geäußert, die Liste ist wie am 07.12.
   Deshalb nichts auf einem PC ausgeführt.
