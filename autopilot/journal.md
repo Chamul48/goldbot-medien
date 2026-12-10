@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-10 (Kurzlauf, ohne PC)
+- „Nächstes Mal“ befolgt: kein PC-Aufruf, auch kein `hostname`. Die Liste zeigt `af79fa25-…` weiter als
+  DESKTOP-0GHOAH2 (die ID wurde also nicht widerrufen). Vom Inhaber gibt es keine Rückmeldung.
+- Shop unverändert (36 Tage). Nichts geändert.
+- **Nächstes Mal:** gleich. Neue ID oder Nachricht vom Inhaber → `hostname` prüfen.
+
 ## 2026-12-09 (Kurzlauf, ohne PC)
 - **Wichtig:** `list_devices` zeigt `af79fa25-…` als „DESKTOP-0GHOAH2“. `hostname` (cmd schlug fehl, dann ohne
   Shell-Angabe) lieferte aber „Mini-von-Jakob.telekom.ip“ über `/bin/zsh`.
