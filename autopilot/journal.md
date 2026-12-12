@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-12 (Kurzlauf, Samstag, ohne PC)
+- Der Lauf vom 11.12. kam erst heute an, deshalb nur ein Lauf.
+- „Nächstes Mal“ befolgt: kein PC-Aufruf. ID `af79fa25-…` unverändert (App jetzt 0.3.6), keine Nachricht vom Inhaber.
+- Shop unverändert (38 Tage). Nichts geändert.
+- **Nächstes Mal:** gleich.
+
 ## 2026-12-10 (Kurzlauf, ohne PC)
 - „Nächstes Mal“ befolgt: kein PC-Aufruf, auch kein `hostname`. Die Liste zeigt `af79fa25-…` weiter als
   DESKTOP-0GHOAH2 (die ID wurde also nicht widerrufen). Vom Inhaber gibt es keine Rückmeldung.
