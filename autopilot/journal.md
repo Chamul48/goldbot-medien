@@ -1,5 +1,9 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-13 (Kurzlauf, Sonntag, ohne PC)
+- „Nächstes Mal“ befolgt: kein PC-Aufruf. Die ID ist unverändert, vom Inhaber kam keine Nachricht. Shop unverändert (39 Tage).
+- **Nächstes Mal:** gleich.
+
 ## 2026-12-12 (Kurzlauf, Samstag, ohne PC)
 - Der Lauf vom 11.12. kam erst heute an, deshalb nur ein Lauf.
 - „Nächstes Mal“ befolgt: kein PC-Aufruf. ID `af79fa25-…` unverändert (App jetzt 0.3.6), keine Nachricht vom Inhaber.
