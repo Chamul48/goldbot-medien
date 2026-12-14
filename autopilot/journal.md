@@ -1,5 +1,10 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-14 (Kurzlauf, Montag, ohne PC)
+- „Nächstes Mal“ befolgt: kein PC-Aufruf. ID `af79fa25-…` unverändert. DESKTOP-II632H2 war vor 36 min online (App 0.3.6).
+  Keine Nachricht vom Inhaber. Shop unverändert (40 Tage).
+- **Nächstes Mal:** gleich.
+
 ## 2026-12-13 (Kurzlauf, Sonntag, ohne PC)
 - „Nächstes Mal“ befolgt: kein PC-Aufruf. Die ID ist unverändert, vom Inhaber kam keine Nachricht. Shop unverändert (39 Tage).
 - **Nächstes Mal:** gleich.
