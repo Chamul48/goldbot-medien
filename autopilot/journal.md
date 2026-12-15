@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-15 (Kurzlauf, ohne PC)
+- Geräteliste wie seit 09.12. (af79fa25 = „DESKTOP-0GHOAH2“, online). Keine Rückmeldung des Inhabers, daher kein PC-Aufruf.
+- Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
+- Preise: Liste vom 30.11. gilt weiter (15 Tage alt). Fiverr: kein neuer Vorschlag ohne Profilabruf.
+- Lehre: Ohne PC bringt der tägliche Lauf keinen neuen Wert. Pausieren, bis die Geräte geklärt sind.
+
 ## 2026-12-14 (Kurzlauf, Montag, ohne PC)
 - „Nächstes Mal“ befolgt: kein PC-Aufruf. ID `af79fa25-…` unverändert. DESKTOP-II632H2 war vor 36 min online (App 0.3.6).
   Keine Nachricht vom Inhaber. Shop unverändert (40 Tage).
