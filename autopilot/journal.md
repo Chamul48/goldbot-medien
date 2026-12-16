@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-16 (Kurzlauf, ohne PC)
+- Geräteliste unverändert (af79fa25 = „DESKTOP-0GHOAH2“, online). Keine Rückmeldung, also kein PC-Aufruf.
+- Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
+- Preise: Liste vom 30.11. gilt weiter (16 Tage alt). Fiverr: kein neuer Vorschlag.
+- Nächstes Mal: Erst wieder voll laufen, wenn der Inhaber die Geräte geklärt hat. Pausenfrage bleibt offen.
+
 ## 2026-12-15 (Kurzlauf, ohne PC)
 - Geräteliste wie seit 09.12. (af79fa25 = „DESKTOP-0GHOAH2“, online). Keine Rückmeldung des Inhabers, daher kein PC-Aufruf.
 - Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
