@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-17 (Kurzlauf, ohne PC)
+- Offener Punkt vom Vortag (Geräte geklärt?): nein. Die Geräteliste zeigt unter af79fa25 jetzt selbst „Mini-von-Jakob.telekom.ip“ (App 0.3.1, online). Die ID springt zwischen PC und fremdem Mac – kein PC-Aufruf.
+- Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
+- Preise: Liste vom 30.11. gilt weiter (17 Tage alt). Fiverr: kein neuer Vorschlag.
+- Nächstes Mal: Wie bisher. Volllauf erst nach Klärung durch den Inhaber (Gerät widerrufen, PC neu verbinden).
+
 ## 2026-12-16 (Kurzlauf, ohne PC)
 - Geräteliste unverändert (af79fa25 = „DESKTOP-0GHOAH2“, online). Keine Rückmeldung, also kein PC-Aufruf.
 - Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
