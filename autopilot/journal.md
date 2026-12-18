@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-18 (Kurzlauf, ohne PC)
+- Offener Punkt (Geräte klären): nicht erledigt. af79fa25 = „Mini-von-Jakob.telekom.ip“ (online). DESKTOP-II632H2 erstmals seit Tagen online, aber unbestätigt → nicht benutzt.
+- Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
+- Preise: Liste vom 30.11. gilt weiter (18 Tage alt). Fiverr: kein neuer Vorschlag.
+- Nächstes Mal: Bestätigt der Inhaber DESKTOP-II632H2 als seinen PC, dort zuerst `hostname` prüfen und dann voll laufen.
+
 ## 2026-12-17 (Kurzlauf, ohne PC)
 - Offener Punkt vom Vortag (Geräte geklärt?): nein. Die Geräteliste zeigt unter af79fa25 jetzt selbst „Mini-von-Jakob.telekom.ip“ (App 0.3.1, online). Die ID springt zwischen PC und fremdem Mac – kein PC-Aufruf.
 - Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
