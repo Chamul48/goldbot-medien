@@ -1,5 +1,11 @@
 # Journal – tägliche Verbesserung (neueste oben)
 
+## 2026-12-19 (Kurzlauf, ohne PC)
+- Offener Punkt (Geräte klären): nicht erledigt. af79fa25 heißt heute wieder „DESKTOP-0GHOAH2“ (App jetzt 0.3.7). Gestern hieß dieselbe ID noch „Mini-von-Jakob“. DESKTOP-II632H2 ist offline. Kein PC-Aufruf.
+- Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
+- Preise: Liste vom 30.11. gilt weiter (19 Tage alt). Fiverr: kein neuer Vorschlag.
+- Nächstes Mal: Wie bisher. Erst nach Klärung durch den Inhaber wieder voll laufen.
+
 ## 2026-12-18 (Kurzlauf, ohne PC)
 - Offener Punkt (Geräte klären): nicht erledigt. af79fa25 = „Mini-von-Jakob.telekom.ip“ (online). DESKTOP-II632H2 erstmals seit Tagen online, aber unbestätigt → nicht benutzt.
 - Shopify gelesen: chuchcapone, letzte Änderung 04.11. Nichts geändert.
